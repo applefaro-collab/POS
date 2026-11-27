@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">เตี๋ยวหน้ามอ POS</string>
+    <string name="title_activity_main">เตี๋ยวหน้ามอ POS</string>
+    <string name="package_name">com.noodle.pos</string>
+    <string name="custom_url_scheme">com.noodle.pos</string>
+</resources>
